@@ -34,9 +34,20 @@ Saya mengembangkan aplikasi web untuk kebutuhan operasional, mulai dari pencatat
 
 | Proyek | Ringkasan | Bahasa Utama | Demo |
 | --- | --- | --- | --- |
-| [NotaFlow](https://github.com/nyawijicode/app-notaku) | Aplikasi untuk membuat dan mengelola nota secara praktis. | TypeScript | [Buka Demo](https://app-notaku.vercel.app) |
-| [Buku Servis](https://github.com/nyawijicode/buku-servis) | Pencatatan servis kendaraan, konsumsi BBM, dan jadwal perawatan. | JavaScript | [Buka Demo](https://buku-servis-one.vercel.app) |
-| [Jasa Angkut Slamet](https://github.com/nyawijicode/jasa-angkut-slamet) | Kalkulator ongkos angkutan dan pemesanan dengan peta rute dan WhatsApp. | TypeScript | [Buka Demo](https://jasa-angkut-slamet.vercel.app) |
+| [app-notaku](https://github.com/nyawijicode/app-notaku) | Aplikasi Nota Generator untuk membuat, mengelola, mencetak, dan mengunduh nota secara praktis dan mudah. | JavaScript | [Buka Demo](https://app-notaku.vercel.app) |
+| [jasa-angkut-slamet](https://github.com/nyawijicode/jasa-angkut-slamet) | Belum ada deskripsi. | TypeScript | [Buka Demo](https://jasa-angkut-slamet.vercel.app) |
+| [buku-servis](https://github.com/nyawijicode/buku-servis) | Aplikasi manajemen buku servis motor dan mobil berbasis React dengan Google Spreadsheet sebagai database dan deployment melalui Vercel. | TypeScript | [Buka Demo](https://buku-servis-one.vercel.app) |
+| [sistem-aset-ta](https://github.com/nyawijicode/sistem-aset-ta) | Belum ada deskripsi. | PHP | - |
+| [coding-test-fe-v1](https://github.com/nyawijicode/coding-test-fe-v1) | coding-test-fe-v1 | TypeScript | - |
+| [manajemen-aset-react](https://github.com/nyawijicode/manajemen-aset-react) | Belum ada deskripsi. | TypeScript | - |
+| [sistem-aset-kp](https://github.com/nyawijicode/sistem-aset-kp) | Belum ada deskripsi. | PHP | - |
+| [kp-sistem-asset](https://github.com/nyawijicode/kp-sistem-asset) | Belum ada deskripsi. | Blade | - |
+| [sistem-asset](https://github.com/nyawijicode/sistem-asset) | Belum ada deskripsi. | Blade | - |
+| [rab-online-sap](https://github.com/nyawijicode/rab-online-sap) | Belum ada deskripsi. | PHP | - |
+| [nyawiji-invoice](https://github.com/nyawijicode/nyawiji-invoice) | Belum ada deskripsi. | - | - |
+| [simple-pos-laravel-vue](https://github.com/nyawijicode/simple-pos-laravel-vue) | Belum ada deskripsi. | Vue | - |
+| [simple-crud-laravel-12-vue-js](https://github.com/nyawijicode/simple-crud-laravel-12-vue-js) | Belum ada deskripsi. | PHP | - |
+| [company-profile-vue-js](https://github.com/nyawijicode/company-profile-vue-js) | Belum ada deskripsi. | Vue | - |
 <!-- PROJECTS:END -->
 
 
