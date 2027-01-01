@@ -31,11 +31,11 @@ Saya mengembangkan aplikasi web untuk kebutuhan operasional, mulai dari pencatat
 
 ## Proyek Pilihan
 
-| Proyek | Ringkasan | Teknologi |
-| --- | --- | --- |
-| [NotaFlow](https://github.com/nyawijicode/app-notaku) | Aplikasi untuk membuat dan mengelola nota secara praktis. | React · Vite · Google Sheets |
-| [Buku Servis](https://github.com/nyawijicode/buku-servis) | Pencatatan servis kendaraan, konsumsi BBM, dan jadwal perawatan. | React · Vite · Google Apps Script |
-| [Jasa Angkut Slamet](https://github.com/nyawijicode/jasa-angkut-slamet) | Kalkulator ongkos angkutan dan pemesanan dengan peta rute dan WhatsApp. | React · TypeScript · MapLibre |
+| Proyek | Ringkasan | Teknologi | Demo |
+| --- | --- | --- | --- |
+| [NotaFlow](https://github.com/nyawijicode/app-notaku) | Aplikasi untuk membuat dan mengelola nota secara praktis. | React · Vite · Google Sheets | [Buka Demo](https://app-notaku.vercel.app) |
+| [Buku Servis](https://github.com/nyawijicode/buku-servis) | Pencatatan servis kendaraan, konsumsi BBM, dan jadwal perawatan. | React · Vite · Google Apps Script | [Buka Demo](https://buku-servis-one.vercel.app) |
+| [Jasa Angkut Slamet](https://github.com/nyawijicode/jasa-angkut-slamet) | Kalkulator ongkos angkutan dan pemesanan dengan peta rute dan WhatsApp. | React · TypeScript · MapLibre | [Buka Demo](https://jasa-angkut-slamet.vercel.app) |
 
 ---
 
