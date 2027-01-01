@@ -35,7 +35,7 @@ Saya mengembangkan aplikasi web untuk kebutuhan operasional, mulai dari pencatat
 | --- | --- | --- |
 | [NotaFlow](https://github.com/nyawijicode/app-notaku) | Aplikasi untuk membuat dan mengelola nota secara praktis. | React · Vite · Google Sheets |
 | [Buku Servis](https://github.com/nyawijicode/buku-servis) | Pencatatan servis kendaraan, konsumsi BBM, dan jadwal perawatan. | React · Vite · Google Apps Script |
-| [Simple POS](https://github.com/nyawijicode/simple-pos-laravel-vue) | Sistem kasir dengan pengelolaan produk, stok, pelanggan, dan laporan. | Laravel · Vue.js |
+| [Jasa Angkut Slamet](https://github.com/nyawijicode/jasa-angkut-slamet) | Kalkulator ongkos angkutan dan pemesanan dengan peta rute dan WhatsApp. | React · TypeScript · MapLibre |
 
 ---
 
