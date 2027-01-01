@@ -7,19 +7,27 @@ readme_path = Path("README.md")
 result = subprocess.run(
     ["gh", "repo", "list", "nyawijicode", "--limit", "100", "--source",
      "--json", "name,url,description,homepageUrl,isFork,isPrivate,primaryLanguage"],
-    check=True, capture_output=True, text=True,
+    check=True,
+    capture_output=True,
+    text=True,
 )
 repos = json.loads(result.stdout)
 
-rows = []
-for repo in repos:
-    if repo.get("isPrivate") or repo.get("isFork"):
-        continue
-    name = repo["name"]
-    if name == "nyawijicode":
-        continue
+# Public repositories with a demo link appear first.
+public_repos = [
+    repo for repo in repos
+    if not repo.get("isPrivate")
+    and not repo.get("isFork")
+    and repo["name"] != "nyawijicode"
+]
+public_repos.sort(key=lambda repo: (
+    0 if repo.get("homepageUrl") else 1,
+    repo["name"].lower(),
+))
 
-    title = html.escape(name)
+rows = []
+for repo in public_repos:
+    title = html.escape(repo["name"])
     description = html.escape(repo.get("description") or "Belum ada deskripsi.")
     language = (repo.get("primaryLanguage") or {}).get("name", "-")
     language = html.escape(language)
