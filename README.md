@@ -1,16 +1,46 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**nyawijicode/nyawijicode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Halo! 👋
 
-Here are some ideas to get you started:
+### Web Developer · Aplikasi Web & Sistem Manajemen
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Membangun aplikasi web yang membantu pekerjaan sehari-hari menjadi lebih praktis.
+
+[![GitHub](https://img.shields.io/badge/GitHub-nyawijicode-181717?style=for-the-badge&logo=github)](https://github.com/nyawijicode)
+
+</div>
+
+---
+
+## Tentang Saya
+
+Saya mengembangkan aplikasi web untuk kebutuhan operasional, mulai dari pencatatan dan pengelolaan data hingga sistem point of sale. Saya senang membuat solusi yang mudah digunakan dan bermanfaat dalam pekerjaan sehari-hari.
+
+## Teknologi
+
+<div align="center">
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Google Apps Script](https://img.shields.io/badge/Google_Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white)
+
+</div>
+
+## Proyek Pilihan
+
+| Proyek | Ringkasan | Teknologi |
+| --- | --- | --- |
+| [NotaFlow](https://github.com/nyawijicode/app-notaku) | Aplikasi untuk membuat dan mengelola nota secara praktis. | React · Vite · Google Sheets |
+| [Buku Servis](https://github.com/nyawijicode/buku-servis) | Pencatatan servis kendaraan, konsumsi BBM, dan jadwal perawatan. | React · Vite · Google Apps Script |
+| [Simple POS](https://github.com/nyawijicode/simple-pos-laravel-vue) | Sistem kasir dengan pengelolaan produk, stok, pelanggan, dan laporan. | Laravel · Vue.js |
+
+---
+
+<div align="center">
+
+Terima kasih sudah berkunjung! ✨
+
+</div>
